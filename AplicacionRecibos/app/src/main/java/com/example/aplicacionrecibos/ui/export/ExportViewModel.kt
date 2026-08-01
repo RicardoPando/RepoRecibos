@@ -31,22 +31,19 @@ class ExportViewModel(private val reciboDao: ReciboDao) : ViewModel() {
             try {
                 // Delegamos la operación pesada al hilo I/O para evitar ANRs
                 withContext(Dispatchers.IO) {
-                    
-                    // Aquí se usaría el método real con @Relation: 
+
+                    // Aquí se usaría el método real con @Relation:
                     // val datos = reciboDao.getRecibosConTransacciones()
-                    
+
                     val csvBuilder = java.lang.StringBuilder()
-                    csvBuilder.append("ReciboID,EmisorID,MontoTotal,Estado,NumeroOperacion
-")
-                    
+                    csvBuilder.append("ReciboID,EmisorID,MontoTotal,Estado,NumeroOperacion\n")
+
                     // Simulación del mapeo iterativo de objetos Kotlin a filas CSV
                     // datos.forEach { item ->
-                    //    csvBuilder.append("${item.recibo.recibolD},${item.recibo.emisorID},${item.recibo.montoTotal},${item.recibo.estado},${item.transaccion?.numeroOperacion ?: "N/A"}
-")
+                    //    csvBuilder.append("${item.recibo.recibolD},${item.recibo.emisorID},${item.recibo.montoTotal},${item.recibo.estado},${item.transaccion?.numeroOperacion ?: "N/A"}\n")
                     // }
-                    csvBuilder.append("1,1,1500.00,pagado,OP-998877
-") 
-                    
+                    csvBuilder.append("1,1,1500.00,pagado,OP-998877\n")
+
                     // Escritura por flujos usando ContentResolver (SAF)
                     context.contentResolver.openOutputStream(uri)?.use { outputStream ->
                         outputStream.write(csvBuilder.toString().toByteArray(Charsets.UTF_8))

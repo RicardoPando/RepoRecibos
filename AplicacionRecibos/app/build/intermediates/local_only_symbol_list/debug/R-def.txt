@@ -5,6 +5,7 @@ id action_to_personaForm
 id action_to_reciboDetail
 id action_to_reciboForm
 id action_to_transaccionForm
+id dashboardFragment
 id domicilioFormFragment
 id domicilioListFragment
 id nav_graph
