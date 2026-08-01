@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.example.aplicacionrecibos.app-merged_res-51:/layout_fragment_persona_detail.xml.flat",
+        "source": "com.example.aplicacionrecibos.app-main-53:/layout/fragment_persona_detail.xml"
+    },
+    {
+        "merged": "com.example.aplicacionrecibos.app-merged_res-51:/navigation_nav_graph.xml.flat",
+        "source": "com.example.aplicacionrecibos.app-main-53:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.example.aplicacionrecibos.app-merged_res-51:/layout_fragment_recibo_detail.xml.flat",
+        "source": "com.example.aplicacionrecibos.app-main-53:/layout/fragment_recibo_detail.xml"
+    },
+    {
+        "merged": "com.example.aplicacionrecibos.app-merged_res-51:/layout_fragment_domicilio_form.xml.flat",
+        "source": "com.example.aplicacionrecibos.app-main-53:/layout/fragment_domicilio_form.xml"
+    },
+    {
+        "merged": "com.example.aplicacionrecibos.app-merged_res-51:/layout_fragment_persona_form.xml.flat",
+        "source": "com.example.aplicacionrecibos.app-main-53:/layout/fragment_persona_form.xml"
+    },
+    {
+        "merged": "com.example.aplicacionrecibos.app-merged_res-51:/layout_fragment_dashboard.xml.flat",
+        "source": "com.example.aplicacionrecibos.app-main-53:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.example.aplicacionrecibos.app-merged_res-51:/layout_fragment_domicilio_detail.xml.flat",
+        "source": "com.example.aplicacionrecibos.app-main-53:/layout/fragment_domicilio_detail.xml"
+    },
+    {
+        "merged": "com.example.aplicacionrecibos.app-merged_res-51:/layout_fragment_domicilio_list.xml.flat",
+        "source": "com.example.aplicacionrecibos.app-main-53:/layout/fragment_domicilio_list.xml"
+    },
+    {
+        "merged": "com.example.aplicacionrecibos.app-merged_res-51:/layout_activity_main.xml.flat",
+        "source": "com.example.aplicacionrecibos.app-main-53:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.aplicacionrecibos.app-merged_res-51:/layout_fragment_transaccion_form.xml.flat",
+        "source": "com.example.aplicacionrecibos.app-main-53:/layout/fragment_transaccion_form.xml"
+    },
+    {
+        "merged": "com.example.aplicacionrecibos.app-merged_res-51:/layout_fragment_recibo_form.xml.flat",
+        "source": "com.example.aplicacionrecibos.app-main-53:/layout/fragment_recibo_form.xml"
+    },
+    {
+        "merged": "com.example.aplicacionrecibos.app-merged_res-51:/layout_fragment_persona_list.xml.flat",
+        "source": "com.example.aplicacionrecibos.app-main-53:/layout/fragment_persona_list.xml"
+    },
+    {
+        "merged": "com.example.aplicacionrecibos.app-merged_res-51:/layout_fragment_recibo_list.xml.flat",
+        "source": "com.example.aplicacionrecibos.app-main-53:/layout/fragment_recibo_list.xml"
+    },
+    {
+        "merged": "com.example.aplicacionrecibos.app-merged_res-51:/layout_fragment_transaccion_list.xml.flat",
+        "source": "com.example.aplicacionrecibos.app-main-53:/layout/fragment_transaccion_list.xml"
+    },
+    {
+        "merged": "com.example.aplicacionrecibos.app-merged_res-51:/layout_fragment_detalle_recibo_form.xml.flat",
+        "source": "com.example.aplicacionrecibos.app-main-53:/layout/fragment_detalle_recibo_form.xml"
+    }
+]

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <!-- Workflow A: Registro de Actores -->
+    <fragment android:id="@+id/personaListFragment" android:name="com.example.aplicacionrecibos.ui.persona.PersonaListFragment">
+        <action android:id="@+id/action_to_personaForm" app:destination="@id/personaFormFragment" />
+    </fragment>
+    <fragment android:id="@+id/personaFormFragment" android:name="com.example.aplicacionrecibos.ui.persona.PersonaFormFragment" />
+
+    <!-- Workflow B: Vinculación Contractual -->
+    <fragment android:id="@+id/domicilioListFragment" android:name="com.example.aplicacionrecibos.ui.domicilio.DomicilioListFragment">
+        <action android:id="@+id/action_to_domicilioForm" app:destination="@id/domicilioFormFragment" />
+    </fragment>
+    <fragment android:id="@+id/domicilioFormFragment" android:name="com.example.aplicacionrecibos.ui.domicilio.DomicilioFormFragment" />
+
+    <!-- Workflow C & D: Emisión de Comprobantes y Liquidación -->
+    <fragment android:id="@+id/reciboListFragment" android:name="com.example.aplicacionrecibos.ui.recibo.ReciboListFragment">
+        <action android:id="@+id/action_to_reciboForm" app:destination="@id/reciboFormFragment" />
+    </fragment>
+    
+    <fragment android:id="@+id/reciboFormFragment" android:name="com.example.aplicacionrecibos.ui.recibo.ReciboFormFragment">
+        <action android:id="@+id/action_to_reciboDetail" app:destination="@id/reciboDetailFragment" />
+    </fragment>
+    
+    <fragment android:id="@+id/reciboDetailFragment" android:name="com.example.aplicacionrecibos.ui.recibo.ReciboDetailFragment">
+        <!-- SafeArg para inyectar el ID del recibo generado -->
+        <argument android:name="reciboId" app:argType="integer" />
+        <action android:id="@+id/action_to_transaccionForm" app:destination="@id/transaccionFormFragment" />
+    </fragment>
+    
+    <fragment android:id="@+id/transaccionFormFragment" android:name="com.example.aplicacionrecibos.ui.transaccion.TransaccionFormFragment">
+        <!-- SafeArg inyectado hacia la transacción -->
+        <argument android:name="reciboId" app:argType="integer" />
+    </fragment>
+
+</navigation>

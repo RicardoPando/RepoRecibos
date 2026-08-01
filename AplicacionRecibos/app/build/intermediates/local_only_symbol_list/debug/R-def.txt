@@ -1,0 +1,33 @@
+R_DEF: Internal format may change without notice
+local
+id action_to_domicilioForm
+id action_to_personaForm
+id action_to_reciboDetail
+id action_to_reciboForm
+id action_to_transaccionForm
+id domicilioFormFragment
+id domicilioListFragment
+id nav_graph
+id personaFormFragment
+id personaListFragment
+id reciboDetailFragment
+id reciboFormFragment
+id reciboListFragment
+id transaccionFormFragment
+layout activity_main
+layout fragment_dashboard
+layout fragment_detalle_recibo_form
+layout fragment_domicilio_detail
+layout fragment_domicilio_form
+layout fragment_domicilio_list
+layout fragment_persona_detail
+layout fragment_persona_form
+layout fragment_persona_list
+layout fragment_recibo_detail
+layout fragment_recibo_form
+layout fragment_recibo_list
+layout fragment_transaccion_form
+layout fragment_transaccion_list
+navigation nav_graph
+string app_name
+style Theme.AplicacionRecibos
