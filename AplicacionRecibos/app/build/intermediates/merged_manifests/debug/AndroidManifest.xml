@@ -19,7 +19,8 @@
         android:appComponentFactory="androidx.core.app.CoreComponentFactory"
         android:debuggable="true"
         android:extractNativeLibs="false"
-        android:supportsRtl="true" >
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AplicacionRecibos" >
         <activity
             android:name="com.example.aplicacionrecibos.MainActivity"
             android:exported="true" >

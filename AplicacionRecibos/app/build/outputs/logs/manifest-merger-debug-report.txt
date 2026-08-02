@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:2:1-15:12
-INJECTED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:2:1-15:12
-INJECTED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:2:1-15:12
-INJECTED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:2:1-15:12
+ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:2:1-16:12
+INJECTED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:2:1-16:12
+INJECTED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:2:1-16:12
+INJECTED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:2:1-16:12
 MERGED from [androidx.navigation:navigation-common:2.7.7] /home/rpando/.gradle/caches/8.9/transforms/d0061d12a81feb27ba82d6160632c48e/transformed/navigation-common-2.7.7/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] /home/rpando/.gradle/caches/8.9/transforms/48634e4d8944dd37718a8f51a10e2799/transformed/navigation-common-ktx-2.7.7/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.navigation:navigation-runtime:2.7.7] /home/rpando/.gradle/caches/8.9/transforms/588d342257f32c2e4fc3a7e4d0258e86/transformed/navigation-runtime-2.7.7/AndroidManifest.xml:17:1-22:12
@@ -74,8 +74,8 @@ MERGED from [androidx.print:print:1.0.0] /home/rpando/.gradle/caches/8.9/transfo
 	xmlns:android
 		ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:2:11-69
 application
-ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:3:5-14:19
-INJECTED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:3:5-14:19
+ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:3:5-15:19
+INJECTED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:3:5-15:19
 MERGED from [com.google.android.material:material:1.10.0] /home/rpando/.gradle/caches/8.9/transforms/c79495111e2e0bbbc422fc47d67c7b35/transformed/material-1.10.0/AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.10.0] /home/rpando/.gradle/caches/8.9/transforms/c79495111e2e0bbbc422fc47d67c7b35/transformed/material-1.10.0/AndroidManifest.xml:22:5-20
 MERGED from [androidx.room:room-runtime:2.6.1] /home/rpando/.gradle/caches/8.9/transforms/46f4b9c97a206e6cede8658ff792d0c3/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
@@ -104,22 +104,24 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] /home/rpando/.gradle/caches
 		ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:5:9-35
 	android:allowBackup
 		ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:4:9-35
+	android:theme
+		ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:6:9-55
 activity#com.example.aplicacionrecibos.MainActivity
-ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:6:9-13:20
+ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:7:9-14:20
 	android:exported
-		ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:8:13-36
+		ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:9:13-36
 	android:name
-		ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:7:13-41
+		ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:8:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:9:13-12:29
+ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:10:13-13:29
 action#android.intent.action.MAIN
-ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:10:17-69
+ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:11:17-69
 	android:name
-		ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:10:25-66
+		ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:11:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:11:17-77
+ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:12:17-77
 	android:name
-		ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:11:27-74
+		ADDED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml:12:27-74
 uses-sdk
 INJECTED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /mnt/B01E9A2B1E99EB1C/MVCrecibos/RepoRecibos/AplicacionRecibos/app/src/main/AndroidManifest.xml

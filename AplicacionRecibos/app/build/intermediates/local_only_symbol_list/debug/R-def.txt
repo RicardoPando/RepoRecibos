@@ -9,6 +9,7 @@ id dashboardFragment
 id domicilioFormFragment
 id domicilioListFragment
 id nav_graph
+id nav_host_fragment
 id personaFormFragment
 id personaListFragment
 id reciboDetailFragment
